@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aqua;
+    justify-items: center;
+    padding: 120px;
+}
+.main{
+    width: 350px;
+    height: 230px;
+    background-color: white;
+}
+#pTag{
+    width: 350px;
+    height: 80px;
+    padding: 50px;
+}

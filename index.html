@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="random.css">
+</head>
+
+<body>
+    <div class="main">
+        <div>
+            <p id="pTag">Input number from 1 - 10</p>
+        </div>
+        <input type="number" id="inputTag">
+        <button onclick="clickHere()">Guess</button>
+    </div>
+</body>
+
+</html>
+<script>
+    let inputTagOne = document.getElementById('inputTag')
+    let display = document.getElementById('pTag')
+
+
+    function clickHere() {
+        const number = Math.ceil(Math.random() * 10);
+        let input = +inputTagOne.value
+        // console.log(`Random number is ${number}`);
+
+        if (input > 10) {
+            console.log(`please input a number between 1 to 10`);
+            let User = 'please input a number between 1 to 10'
+            display.innerHTML = User
+        } else if (input === number) {
+            console.log(`The guess is correct`);
+            let User = `Correct Answer is ${number}, You WON!`
+
+            display.innerHTML = User
+        }
+        else {
+            console.log(`You are wrong, the answer is ${number}`);
+            let User = `You are wrong, the answer is ${number}`
+            display.innerHTML = User
+        }
+
+    }
+
+
+</script>
